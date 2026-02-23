@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transition: background 0.6s ease;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+.buttons {
+    margin-bottom: 50px;
+}
+
+button {
+    padding: 14px 30px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Цвета сезонов */
+.winter { background: #3498db; }
+.spring { background: #2ecc71; }
+.summer { background: #f39c12; }
+.autumn { background: #e67e22; }
+
+.months {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.month {
+    padding: 30px 45px;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    border-radius: 20px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.birthday {
+    border: 4px solid white;
+    box-shadow: 0 0 20px white;
+    transform: scale(1.1);
+}
